@@ -2,50 +2,52 @@ import React from 'react'
 import Navbar from '../components/Navbar'
 import appLogo from '../assests/title_logo.png';
 import scan from '../assests/swiggy-qr.png'
+import ClickSpark from '../components/ClickSpark';
+
 
 function Home() {
   const Menu = [
-      { name: "Briyani" ,
-        image: "https://png.pngtree.com/png-vector/20240731/ourmid/pngtree-traditional-indian-mutton-biryani-png-image_13300367.png",
-        link: "https://www.swiggy.com/collections/83639?collection_id=83639&search_context=biryani&tags=layout_CCS_Biryani&type=rcv2",
-      },
-      { name: "Idli",
-        image: "https://png.pngtree.com/png-vector/20240809/ourmid/pngtree-breakfast-idli-png-image_13420814.png",
-        link: "https://www.swiggy.com/collections/80440?collection_id=80440&search_context=idli&tags=layout_CCS_Idli&type=rcv2",
-      },
-      { name: "Parotta",
-        image: "https://png.pngtree.com/png-vector/20250301/ourmid/pngtree-a-plate-of-stuffed-parathas-with-yogurt-and-pickles-on-transparent-png-image_15682989.png",
-        link: "https://www.swiggy.com/collections/80477?collection_id=80477&type=rcv2",
-      },
-      { name: "Dosa",
-        image: "https://static.vecteezy.com/system/resources/previews/047/406/256/non_2x/dosa-isolated-on-a-translucent-background-png.png",
-        link: "https://www.swiggy.com/collections/80424?collection_id=80424&tags=layout_CCS_Dosa&type=rcv2",
-      },
-      {
-        name: "Pizza",
-        image: "https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-authentic-italian-pizza-with-cheese-and-fresh-vegetable-toppings-png-image_14714611.png",
-        link: "https://www.swiggy.com/collections/83631?collection_id=83631&search_context=pizza&tags=layout_CCS_Pizza&type=rcv2",
-      },
-      { name: "Burger",
-        image: "https://png.pngtree.com/png-clipart/20240830/original/pngtree-burger-with-floating-ingredient-png-image_15881303.png",
-        link: "https://www.swiggy.com/collections/83637?collection_id=83637&search_context=burger&tags=layout_CCS_Burger&type=rcv2",
-      },
-      { name: "Cake",
-        image: "https://static.vecteezy.com/system/resources/thumbnails/047/842/674/small/black-forest-cake-with-chocolate-sponge-cake-cherries-and-whipped-cream-png.png",
-        link: "https://www.swiggy.com/collections/83655?collection_id=83655&tags=layout_CCS_Cake&type=rcv2",
-      },
-      { name: "Shawarma",
-        image: "https://png.pngtree.com/png-clipart/20241021/original/pngtree-crispy-shawarma-wrap-png-image_16442725.png",
-        link: "https://www.swiggy.com/collections/80402?collection_id=80402&tags=layout_Shawarma_Contextual&type=rcv2",
-      },
-      { name: "Ice Cream",
-        image: "https://png.pngtree.com/png-vector/20240611/ourmid/pngtree-a-bowl-of-ice-cream-with-chocolate-chips-on-white-background-png-image_12692354.png",
-        link: "https://www.swiggy.com/collections/83640?collection_id=83640&tags=layout_CCS_IceCreams&type=rcv2",
-      },
-      { name: "Noodles",
-        image: "https://png.pngtree.com/png-vector/20250217/ourmid/pngtree-bowl-of-noodles-with-chopsticks-png-image_15490597.png",
-        link: "https://www.swiggy.com/collections/80463?collection_id=80463&type=rcv2",
-      }
+    { name: "Briyani" ,
+      image: "https://png.pngtree.com/png-vector/20240731/ourmid/pngtree-traditional-indian-mutton-biryani-png-image_13300367.png",
+      link: "https://www.swiggy.com/collections/83639?collection_id=83639&search_context=biryani&tags=layout_CCS_Biryani&type=rcv2",
+    },
+    { name: "Idli",
+      image: "https://png.pngtree.com/png-vector/20240809/ourmid/pngtree-breakfast-idli-png-image_13420814.png",
+      link: "https://www.swiggy.com/collections/80440?collection_id=80440&search_context=idli&tags=layout_CCS_Idli&type=rcv2",
+    },
+    { name: "Parotta",
+      image: "https://png.pngtree.com/png-vector/20250301/ourmid/pngtree-a-plate-of-stuffed-parathas-with-yogurt-and-pickles-on-transparent-png-image_15682989.png",
+      link: "https://www.swiggy.com/collections/80477?collection_id=80477&type=rcv2",
+    },
+    { name: "Dosa",
+      image: "https://static.vecteezy.com/system/resources/previews/047/406/256/non_2x/dosa-isolated-on-a-translucent-background-png.png",
+      link: "https://www.swiggy.com/collections/80424?collection_id=80424&tags=layout_CCS_Dosa&type=rcv2",
+    },
+    {
+      name: "Pizza",
+      image: "https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-authentic-italian-pizza-with-cheese-and-fresh-vegetable-toppings-png-image_14714611.png",
+      link: "https://www.swiggy.com/collections/83631?collection_id=83631&search_context=pizza&tags=layout_CCS_Pizza&type=rcv2",
+    },
+    { name: "Burger",
+      image: "https://png.pngtree.com/png-clipart/20240830/original/pngtree-burger-with-floating-ingredient-png-image_15881303.png",
+      link: "https://www.swiggy.com/collections/83637?collection_id=83637&search_context=burger&tags=layout_CCS_Burger&type=rcv2",
+    },
+    { name: "Cake",
+      image: "https://static.vecteezy.com/system/resources/thumbnails/047/842/674/small/black-forest-cake-with-chocolate-sponge-cake-cherries-and-whipped-cream-png.png",
+      link: "https://www.swiggy.com/collections/83655?collection_id=83655&tags=layout_CCS_Cake&type=rcv2",
+    },
+    { name: "Shawarma",
+      image: "https://png.pngtree.com/png-clipart/20241021/original/pngtree-crispy-shawarma-wrap-png-image_16442725.png",
+      link: "https://www.swiggy.com/collections/80402?collection_id=80402&tags=layout_Shawarma_Contextual&type=rcv2",
+    },
+    { name: "Ice Cream",
+      image: "https://png.pngtree.com/png-vector/20240611/ourmid/pngtree-a-bowl-of-ice-cream-with-chocolate-chips-on-white-background-png-image_12692354.png",
+      link: "https://www.swiggy.com/collections/83640?collection_id=83640&tags=layout_CCS_IceCreams&type=rcv2",
+    },
+    { name: "Noodles",
+      image: "https://png.pngtree.com/png-vector/20250217/ourmid/pngtree-bowl-of-noodles-with-chopsticks-png-image_15490597.png",
+      link: "https://www.swiggy.com/collections/80463?collection_id=80463&type=rcv2",
+    }
   ]
   const Menu1 = [
     { name: "Pancake",
@@ -143,92 +145,99 @@ function Home() {
       link: "https://www.swiggy.com/instamart/category-listing?categoryName=Pharma%20and%20Hygiene",
     }
   ]
-
-  return (
-    <div>
-      <Navbar />
-        <h1 className=' text-2xl font-bold p-5 ml-20 pt-16'>Order our best food options</h1>
-      <div className='overflow-x-scroll scrollbar-hide ml-24 mr-40 '>
-        <div className='flex text-center p-4 gap-8 scroll-smooth'>
-          {Menu.map((item) => (
-            <div 
-              key={item.name} 
-              className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
-            >
-              <a href={item.link}>
-                <img 
-                  src={item.image} 
-                  alt={item.name} 
-                  className='w-full h-[130px] object-contain rounded hover:scale-125 transition bg-white' 
-                />
-              </a>
-              <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+    return (
+      <ClickSpark
+        sparkColor='#fff'
+        sparkSize={10}
+        sparkRadius={15}
+        sparkCount={8}
+        duration={400}
+      >
+        
+        <div>
+          <Navbar />
+            <h1 className=' text-2xl font-bold p-5 ml-20 pt-16'>Order our best food options</h1>
+          <div className='overflow-x-scroll scrollbar-hide ml-24 mr-40 '>
+            <div className='flex text-center p-4 gap-8 scroll-smooth'>
+              {Menu.map((item) => (
+                <div 
+                  key={item.name} 
+                  className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
+                >
+                  <a href={item.link}>
+                    <img 
+                      src={item.image} 
+                      alt={item.name} 
+                      className='w-full h-[130px] object-contain rounded hover:scale-125 transition bg-white' 
+                    />
+                  </a>
+                  <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
-        <div className='flex text-center p-4 gap-8 scroll-smooth '>
-          {Menu1.map((item) => (
-            <div 
-              key={item.name} 
-              className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
-            >
-              <a href={item.link}>
-                <img 
-                  src={item.image} 
-                  alt={item.name} 
-                  className='w-full h-[130px] object-contain rounded hover:scale-125 transition bg-white' 
-                />
-              </a>
-              <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+            <div className='flex text-center p-4 gap-8 scroll-smooth '>
+              {Menu1.map((item) => (
+                <div 
+                  key={item.name} 
+                  className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
+                >
+                  <a href={item.link}>
+                    <img 
+                      src={item.image} 
+                      alt={item.name} 
+                      className='w-full h-[130px] object-contain rounded hover:scale-125 transition bg-white' 
+                    />
+                  </a>
+                  <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
-      </div>
-      <div>
-        <h1 className=' text-2xl font-bold p-5 ml-20 pt-16'>Shop groceries on Instamart </h1>
-        <div className='overflow-x-scroll scrollbar-hide ml-24 mr-40 pt-4'>
-          <div className='flex text-center p-4 gap-8 scroll-smooth'>
-            {Instamart.map((item) => (
-              <div 
-                key={item.name} 
-                className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
-              >
-                <a href={item.link}>
-                  <img 
-                    src={item.image} 
-                    alt={item.name} 
-                    className='w-full h-[130px] object-contain border-2  rounded hover:scale-125 transition bg-white' 
-                  />
-                </a>
-                <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+          </div>
+          <div>
+            <h1 className=' text-2xl font-bold p-5 ml-20 pt-16'>Shop groceries on Instamart </h1>
+            <div className='overflow-x-scroll scrollbar-hide ml-24 mr-40 pt-4'>
+              <div className='flex text-center p-4 gap-8 scroll-smooth'>
+                {Instamart.map((item) => (
+                  <div 
+                    key={item.name} 
+                    className='flex flex-col items-center flex-shrink-0 w-[120px] h-[180px] justify-between'
+                  >
+                    <a href={item.link}>
+                      <img 
+                        src={item.image} 
+                        alt={item.name} 
+                        className='w-full h-[130px] object-contain border-2  rounded hover:scale-125 transition bg-white' 
+                      />
+                    </a>
+                    <h1 className='text-lg font-medium mt-2'>{item.name}</h1>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
-        </div>
-      </div>
-      <div className="bg-[#1C1C1E] text-white p-3 md:p-12 flex flex-col md:flex-row items-center justify-between">
-      {/* Left Section: Text and Logo */}
-        <div className="md:w-1/2 space-y-4">
-          <div className='flex gap-2'>
-            <img src={appLogo} alt="Swiggy Logo" className="w-8 rounded" />
-            <h4 className='mt-2 text-[#FF5F15] font-extrabold'>Swiggy</h4>
-          </div> 
-          <h2 className="text-2xl md:text-4xl font-bold">Get the Swiggy App now!</h2>
-          <p className="text-lg text-gray-300">
-            For best offers and discounts curated specially for you...
-          </p>
-        </div>
+          <div className="bg-[#1C1C1E] text-white p-3 md:p-12 flex flex-col md:flex-row items-center justify-between">
+          {/* Left Section: Text and Logo */}
+            <div className="md:w-1/2 space-y-4">
+              <div className='flex gap-2'>
+                <img src={appLogo} alt="Swiggy Logo" className="w-8 rounded" />
+                <h4 className='mt-2 text-[#FF5F15] font-extrabold'>Swiggy</h4>
+              </div> 
+              <h2 className="text-2xl md:text-4xl font-bold">Get the Swiggy App now!</h2>
+              <p className="text-lg text-gray-300">
+                For best offers and discounts curated specially for you...
+              </p>
+            </div>
 
-        {/* Right Section: QR Code in Phone */}
-        <div className="md:w-1/2 mt-16 md:mt-0 flex flex-col items-center">
-          <div className="bg-white rounded-xl shadow-lg w-auto flex items-center justify-center">
-            <img src={scan} alt="QR Code" className="w-[500px] h-auto" />
+            {/* Right Section: QR Code in Phone */}
+            <div className="md:w-1/2 mt-16 md:mt-0 flex flex-col items-center">
+              <div className="bg-white rounded-xl shadow-lg w-auto flex items-center justify-center">
+                <img src={scan} alt="QR Code" className="w-[500px] h-auto" />
+              </div>
+              {/* <p className="text-red-500 mt-4 text-sm font-semibold">Scan to download</p> */}
+            </div>
           </div>
-          {/* <p className="text-red-500 mt-4 text-sm font-semibold">Scan to download</p> */}
         </div>
-      </div>
-    </div>
-  )
+      </ClickSpark>
+    )
 }
-
-export default Home
+ export default Home

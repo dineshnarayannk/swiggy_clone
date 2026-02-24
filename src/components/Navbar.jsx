@@ -41,8 +41,8 @@ function Navbar() {
               <li><a href="https://www.swiggy.com/corporate/" target='_blank'>Swiggy Corporate</a></li>
               <li><a href="https://partner.swiggy.com/login#/swiggy" target='_blank'>Partner with us</a></li>
             </ul>
-            <button className='gap-10 border-2 border-black px-4 py-2'>Get the App ↗</button>
-            <button className='border-2 border-black px-6 py-2 bg-black text-white'>Sign in</button>
+            <button className='gap-10 border-2 rounded-2xl border-white px-4 py-2'>Get the App ↗</button>
+            <button className='border-2 rounded-xl border-white px-6 py-2 bg-black text-white'>Sign in</button>
           </div>
         </div>
         <h1 className='text-center font-bold text-5xl mt-20'>Order food & groceries. Discover </h1>
